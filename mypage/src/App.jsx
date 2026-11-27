@@ -120,6 +120,7 @@ function App() {
         </div>
       </section>
       <footer>© 2026 {name}. 나의 첫 React 홈페이지</footer>
+      <footer>© 2026 {name}. 나의 첫 React 홈페이지</footer>
     </main>
   );
 }
